@@ -44,6 +44,7 @@
 #include "core/os/memory.h"
 #include "core/variant/variant.h"
 #include <mbedtls/sha512.h>
+#include <mbedtls/compat-2.x.h>
 
 MariaDB::MariaDB() {
 }
